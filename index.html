@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-팝 세계 - 한국 대중음악의 매력</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+                                                                       body {
+               font-family: 'Segoe UI Light', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+               line-height: 1.6;
+               color: #fff;
+               background: linear-gradient(-45deg, #00ff88 0%, #000 20%, #000 80%, #00ff88 100%);
+               background-size: 200% 200%;
+               animation: edgeGlow 6s ease-in-out infinite;
+               animation-iteration-count: infinite;
+               animation-direction: alternate;
+               min-height: 100vh;
+               font-weight: 300;
+           }
+
+        @keyframes edgeGlow {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 0 40px 0;
+            color: white;
+            background: transparent;
+            margin: 0 -20px 20px -20px;
+            border-radius: 0;
+        }
+
+        h1 {
+            font-size: 7.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+            font-family: 'Segoe Script', cursive, serif;
+            font-weight: normal;
+            color: #00ff88;
+            text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .main-content {
+            background: transparent;
+            border-radius: 0;
+            padding: 60px;
+            margin: 20px 0;
+        }
+
+        .section {
+            margin-bottom: 100px;
+        }
+
+        .section h2 {
+            color: #00ff88;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #00ff88;
+            padding-bottom: 15px;
+            font-family: 'Segoe Script', cursive, serif;
+            font-weight: normal;
+        }
+
+        .section p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            text-align: justify;
+            font-weight: 300;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%);
+            color: #000;
+            padding: 25px;
+            border-radius: 0;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid #00ff88;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .popular-groups {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .group-card {
+            background: #2d2d2d;
+            border: 2px solid #00ff88;
+            border-radius: 0;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            color: #fff;
+        }
+
+        .group-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 255, 136, 0.3);
+            border-color: #00ffaa;
+        }
+
+        .group-card h4 {
+            color: #00ff88;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .group-card p {
+            color: #ccc;
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        .cta-section {
+            text-align: center;
+            background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%);
+            color: #000;
+            padding: 50px;
+            border-radius: 0;
+            margin: 50px 0;
+            border: 1px solid #00ff88;
+        }
+
+        .cta-section h2 {
+            color: #000;
+            border-bottom: none;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section p {
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #000;
+            color: #00ff88;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            border: 2px solid #00ff88;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,255,136,0.4);
+            background: #00ff88;
+            color: #000;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: white;
+            opacity: 0.8;
+            font-weight: 300;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 5rem;
+            }
+            
+            .main-content {
+                padding: 20px;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .popular-groups {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>K-POP WORLD</h1>
+            <p class="subtitle">한국 대중음악의 매력과 세계적인 영향력을 알아보세요<br>
+            화려한 퍼포먼스부터 독창적인 음악성까지,<br>
+            전 세계를 사로잡은 K-팝의 모든 것을 만나보세요</p>
+        </header>
+
+        <main class="main-content">
+                         <section class="section">
+                 <h2>What is K-POP?</h2>
+                 <p>K-팝(Korean Pop)은 한국의 대중음악을 일컫는 용어로, 1990년대 후반부터 시작되어 2010년대 이후 전 세계적으로 큰 인기를 얻고 있는 음악 장르입니다. 독특한 음악성, 화려한 퍼포먼스, 그리고 체계적인 연습 시스템으로 세계 음악 시장을 사로잡았습니다.</p>
+             </section>
+
+                         <section class="section">
+                 <h2>K-POP Features</h2>
+                 <div class="features">
+                    <div class="feature-card">
+                        <h3>완벽한 퍼포먼스</h3>
+                        <p>춤과 노래를 동시에 소화하는 완벽한 무대 매너</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>독창적인 컨셉</h3>
+                        <p>매번 새로운 테마와 스토리로 구성된 독특한 음악 세계</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>글로벌 어필</h3>
+                        <p>한국어 가사와 영어 가사를 조합한 세계 시장 공략</p>
+                    </div>
+                </div>
+            </section>
+
+                         <section class="section">
+                 <h2>Popular K-POP Groups</h2>
+                 <div class="popular-groups">
+                    <div class="group-card">
+                        <h4>BTS (방탄소년단)</h4>
+                        <p>세계적인 슈퍼스타, 글로벌 팬덤 '아미'를 보유</p>
+                    </div>
+                    <div class="group-card">
+                        <h4>BLACKPINK</h4>
+                        <p>강렬한 퍼포먼스와 독보적인 패션으로 세계적 인기</p>
+                    </div>
+                    <div class="group-card">
+                        <h4>TWICE</h4>
+                        <p>상큼하고 귀여운 매력으로 일본과 동남아시아에서 인기</p>
+                    </div>
+                    <div class="group-card">
+                        <h4>SEVENTEEN</h4>
+                        <p>자체 제작 그룹으로 뛰어난 음악성과 퍼포먼스</p>
+                    </div>
+                </div>
+            </section>
+
+                         <section class="section">
+                 <h2>K-POP Growth</h2>
+                 <p>K-팝은 단순한 음악 장르를 넘어서 한국의 문화를 전 세계에 알리는 '한류'의 핵심 요소가 되었습니다. 소셜미디어의 발전과 함께 전 세계 팬들과의 소통이 활발해졌고, 이는 K-팝의 글로벌 성공에 큰 역할을 했습니다.</p>
+                 <p>특히 BTS의 빌보드 차트 1위 달성, BLACKPINK의 유튜브 구독자 수 기록 등은 K-팝이 세계 음악 시장에서 차지하는 위치를 명확히 보여줍니다.</p>
+             </section>
+
+                         <section class="cta-section">
+                 <h2>Explore the World of K-POP!</h2>
+                 <p>다양한 K-팝 아티스트들의 음악을 감상하고, 그들의 이야기를 알아보세요.</p>
+                 <a href="https://www.youtube.com/watch?v=eny0BqmSwmM&list=RDeny0BqmSwmM&start_radio=1" target="_blank" class="cta-button">K-팝 음악 듣기</a>
+             </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 K-팝 세계. 한국 대중음악의 아름다움을 전합니다.</p>
+        </footer>
+    </div>
+</body>
+</html>
